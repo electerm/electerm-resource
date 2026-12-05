@@ -27,6 +27,7 @@ Besides the mainstream Windows / macOS / Linux / Android platforms, electerm als
 - [electerm-ios](https://github.com/electerm/electerm-ios): iOS app
 - [electerm online](https://cloud.electerm.org): Public free online electerm app
 - [electerm AI](https://ai.electerm.org): Free AI for electerm users
+- [Electerm documentation](https://docs.electerm.org)
 - [theme.electerm.org](https://theme.electerm.org): Theme live editor, live preview & sharing
 - [electerm demo](https://demo.electerm.org): Online demo of electerm
 - [electerm deb repo](https://repos.electerm.org/deb): Debian repo of electerm
